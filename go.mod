@@ -1,6 +1,6 @@
 module github.com/bendrucker/terraform-rm-provider
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/hashicorp/hcl/v2 v2.0.0
@@ -18,5 +18,5 @@ require (
 	github.com/mitchellh/go-wordwrap v1.0.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/zclconf/go-cty v1.1.0 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
